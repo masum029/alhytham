@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">Demo illustration of a school science laboratory</title>
+  <rect width="900" height="600" fill="#edf5f2"/>
+  <rect x="66" y="56" width="768" height="330" rx="18" fill="#fff" stroke="#d8e6df" stroke-width="8"/>
+  <rect x="106" y="98" width="250" height="184" rx="10" fill="#d8ebe9"/>
+  <path d="M231 98v184M106 190h250" stroke="#fff" stroke-width="14"/>
+  <rect x="408" y="102" width="370" height="178" rx="12" fill="#f4f7ed"/>
+  <g fill="#0e5b43">
+    <circle cx="454" cy="148" r="18"/><circle cx="521" cy="148" r="18"/><circle cx="588" cy="148" r="18"/><circle cx="655" cy="148" r="18"/><circle cx="722" cy="148" r="18"/>
+  </g>
+  <g fill="#c89b52">
+    <circle cx="454" cy="222" r="18"/><circle cx="521" cy="222" r="18"/><circle cx="588" cy="222" r="18"/><circle cx="655" cy="222" r="18"/><circle cx="722" cy="222" r="18"/>
+  </g>
+  <path d="M98 398h704v54H98z" fill="#18332b"/>
+  <path d="M180 452l-22 104M710 452l22 104" stroke="#18332b" stroke-width="22"/>
+  <path d="M355 352h76v26l28 61c8 17-3 37-22 37h-88c-19 0-30-20-22-37l28-61z" fill="#92d7c2" stroke="#0e5b43" stroke-width="9"/>
+  <path d="M359 420h71" stroke="#fff" stroke-width="9"/>
+  <path d="M534 338h52v30l23 58c7 17-5 35-23 35h-52c-18 0-30-18-23-35l23-58z" fill="#e6c37c" stroke="#0e5b43" stroke-width="9"/>
+</svg>

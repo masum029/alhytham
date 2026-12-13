@@ -1,0 +1,417 @@
+{
+  "site": {
+    "name": "Al Hytham International Academy",
+    "tagline": "Nurturing hearts • Thoughtful learning • Preparing for leadership",
+    "phone": "+880 1829-711665, +880 1577-720000",
+    "email": "info@alhythamacademy.com",
+    "address": "House 19, Road 06, DIT Project, Merul Badda, Dhaka 1212",
+    "topMessage": "Our journey to nurture people of integrity",
+    "loginUrl": "#",
+    "logo": "assets/images/common/logo.jpeg",
+    "footerDescription": "Al Hytham International Academy is committed to nurturing a generation grounded in faith, enriched with knowledge, strong in character, and ready to lead with confidence and responsibility.",
+    "mapUrl": "https://maps.app.goo.gl/",
+    "copyrightYear": "2026",
+    "socials": [
+      {
+        "label": "Facebook",
+        "icon": "f",
+        "url": "https://www.facebook.com/"
+      },
+      {
+        "label": "YouTube",
+        "icon": "▶",
+        "url": "https://www.youtube.com/"
+      }
+    ],
+    "addressHours": "Saturday–Thursday: 9:00 AM–3:00 PM"
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "url": "/about",
+      "children": [
+        {
+          "id": "alHaytham",
+          "label": "Al-Haytham",
+          "url": "/about-ibn-haytham"
+        },
+        {
+          "id": "chairman",
+          "label": "Chairman's Message",
+          "url": "/chairman-message"
+        },
+        {
+          "id": "visionMission",
+          "label": "Vision and Mission",
+          "url": "/goals"
+        },
+        {
+          "id": "values",
+          "label": "Character and Values",
+          "url": "/view/morality-and-values"
+        }
+      ]
+    },
+    {
+      "id": "academics",
+      "label": "Academics",
+      "url": "/syllabus",
+      "children": [
+        {
+          "id": "curriculum",
+          "label": "Curriculum Overview",
+          "url": "/syllabus"
+        },
+        {
+          "id": "teachers",
+          "label": "Our Teachers",
+          "url": "/teachers"
+        },
+        {
+          "id": "quran",
+          "label": "Qur’an Memorisation",
+          "url": "/view/hifzul-quran"
+        },
+        {
+          "id": "languages",
+          "label": "Language Skills",
+          "url": "/view/language-skills"
+        },
+        {
+          "id": "technology",
+          "label": "Modern Technology",
+          "url": "/view/modern-technology"
+        },
+        {
+          "id": "books",
+          "label": "Academy Books",
+          "url": "/view/own-books"
+        },
+        {
+          "id": "pathways",
+          "label": "Learning Pathways",
+          "url": "/view/route-change"
+        },
+        {
+          "id": "halaqah",
+          "label": "Halaqah and Nasihah",
+          "url": "/view/halaka-and-nasihah"
+        }
+      ]
+    },
+    {
+      "id": "admissions",
+      "label": "Admissions",
+      "url": "/admission-procedure",
+      "children": [
+        {
+          "id": "process",
+          "label": "Admission Process",
+          "url": "/admission-procedure"
+        },
+        {
+          "id": "outline",
+          "label": "Admission Outline",
+          "url": "/admission_outline"
+        },
+        {
+          "id": "prospectus",
+          "label": "Prospectus",
+          "url": "/prospectus"
+        },
+        {
+          "id": "fees",
+          "label": "Fee Chart",
+          "url": "/fee-chart"
+        }
+      ]
+    },
+    {
+      "id": "campus",
+      "label": "Campus",
+      "url": "/campus",
+      "children": [
+        {
+          "id": "gallery",
+          "label": "Gallery",
+          "url": "/gallery"
+        },
+        {
+          "id": "video",
+          "label": "Video Gallery",
+          "url": "/video"
+        },
+        {
+          "id": "branches",
+          "label": "Our Branches",
+          "url": "/branch"
+        },
+        {
+          "id": "dhakaBranch",
+          "label": "Dhaka Branch",
+          "url": "/branch/dhaka"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "label": "Resources",
+      "url": "/notice",
+      "children": [
+        {
+          "id": "notices",
+          "label": "Notices",
+          "url": "/notice"
+        },
+        {
+          "id": "contact",
+          "label": "Contact",
+          "url": "/contact"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ",
+          "url": "/faq"
+        },
+        {
+          "id": "parentLearning",
+          "label": "Islamic Learning for Parents",
+          "url": "/view/parents-diniyat"
+        }
+      ]
+    }
+  ],
+  "announcementsTitle": "Important Updates",
+  "announcements": [
+    {
+      "id": 1,
+      "date": "June 10, 2026",
+      "title": "Notice regarding CCTV installation on student transport",
+      "url": "/notice_details/1"
+    },
+    {
+      "id": 2,
+      "date": "May 20, 2026",
+      "title": "Eid al-Adha holiday and important instructions",
+      "url": "/notice_details/2"
+    },
+    {
+      "id": 3,
+      "date": "April 8, 2026",
+      "title": "Urgent notice on student health and prevention of infectious diseases",
+      "url": "/notice_details/3"
+    },
+    {
+      "id": 4,
+      "date": "March 5, 2026",
+      "title": "Holiday notice for Ramadan and Eid al-Fitr 2026",
+      "url": "/notice_details/4"
+    },
+    {
+      "id": 5,
+      "date": "January 21, 2026",
+      "title": "Annual sports competition and awards ceremony 2026",
+      "url": "/notice_details/5"
+    }
+  ],
+  "homepage": {
+    "hero": {
+      "eyebrow": "Knowledge • Practice • Tarbiyah",
+      "title": "Nurturing people of integrity through Qur’an and Sunnah and relevant education",
+      "description": "Al Hytham International Academy is committed to nurturing a generation with strong character, sound Islamic knowledge, and a grounding in the knowledge and sciences needed for life today.",
+      "primaryLabel": "Explore Admissions",
+      "primaryLink": "/admission-procedure",
+      "secondaryLabel": "About Us",
+      "secondaryLink": "/about",
+      "note": "Established in 2023",
+      "image": "/assets/images/slider/s-2.png",
+      "imageAlt": "Al Hytham International Academy campus",
+      "floatingTitle": "Integrated Education",
+      "floatingSubtitle": "A balance of Islamic and general education"
+    },
+    "about": {
+      "kicker": "About the Academy",
+      "title": "Why Al Hytham International Academy",
+      "description": "Our educational approach supports students' knowledge, faith, and character through Qur’an- and Sunnah-based learning, the national curriculum, languages, science, and technology.",
+      "linkLabel": "Learn About the Academy",
+      "stats": [
+        {
+          "value": "2023",
+          "label": "Year Established"
+        },
+        {
+          "value": "09",
+          "label": "Distinctive Learning Features"
+        },
+        {
+          "value": "02",
+          "label": "Branches"
+        }
+      ]
+    },
+    "features": {
+      "kicker": "What Makes Us Distinctive",
+      "title": "What Makes Al Hytham International Academy Distinctive",
+      "description": "Our approach brings together Islamic knowledge, relevant skills, and the development of good character.",
+      "items": [
+        {
+          "icon": "۞",
+          "title": "Integrated Curriculum",
+          "description": "An effort to nurture a generation through a blend of general and Islamic education.",
+          "url": "/syllabus"
+        },
+        {
+          "icon": "☾",
+          "title": "Qur’an Memorisation",
+          "description": "A strong focus on learning the foundational texts of the Qur’an and Sunnah and on Qur’an memorisation.",
+          "url": "/view/hifzul-quran"
+        },
+        {
+          "icon": "文",
+          "title": "Language Skills",
+          "description": "Language learning to support communication, engagement with today's challenges, and effective da‘wah.",
+          "url": "/view/language-skills"
+        },
+        {
+          "icon": "▤",
+          "title": "Academy-Developed Learning Materials",
+          "description": "Islamic Studies taught with learning materials developed by the academy.",
+          "url": "/view/own-books"
+        },
+        {
+          "icon": "⌘",
+          "title": "Thoughtful Use of Technology",
+          "description": "A considered and purposeful use of technology in learning.",
+          "url": "/view/modern-technology"
+        },
+        {
+          "icon": "⇄",
+          "title": "Options for Changing Learning Pathways",
+          "description": "A syllabus designed with students' future education pathways in mind.",
+          "url": "/view/route-change"
+        },
+        {
+          "icon": "♡",
+          "title": "Character and Values",
+          "description": "Nurturing manners, practice, and the application of enduring Islamic values in daily life.",
+          "url": "/view/morality-and-values"
+        },
+        {
+          "icon": "◉",
+          "title": "Halaqah and Nasihah Programme",
+          "description": "A collaborative effort by teachers and parents to support students' academic and character development.",
+          "url": "/view/halaka-and-nasihah"
+        },
+        {
+          "icon": "☷",
+          "title": "Islamic Learning for Parents",
+          "description": "Encouraging parents to learn about Islam and nurture an Islamic learning environment at home.",
+          "url": "/view/parents-diniyat"
+        }
+      ]
+    },
+    "facilities": {
+      "kicker": "Campus and Student Support",
+      "title": "Facilities and Support",
+      "description": "The academy provides a range of facilities and support, with students' learning, transport, accommodation, and financial needs in mind.",
+      "image": "/assets/images/slider/s-2.png",
+      "imageAlt": "Al Hytham International Academy campus",
+      "photoTitle": "Al Hytham International Academy",
+      "photoSubtitle": "DIT Project, Merul Badda, Dhaka",
+      "items": [
+        {
+          "title": "Transport",
+          "description": "Routes, pick-up points, seats, and fees may change by academic year. Confirm availability in your area and the current schedule with the admissions office."
+        },
+        {
+          "title": "Residential Accommodation",
+          "description": "If residential facilities are available, confirm eligible grades, availability, supervision, meals, and costs with the admissions office."
+        },
+        {
+          "title": "Scholarship Opportunities",
+          "description": "Ask the admissions office whether assistance is available for eligible students, and confirm the criteria, application process, and amount."
+        },
+        {
+          "title": "Sibling Fee Concession",
+          "description": "Ask the admissions office whether a sibling fee concession applies, who is eligible, and what the concession covers."
+        }
+      ]
+    },
+    "quote": {
+      "kicker": "A Message from the Chairman",
+      "text": "Unless children are nurtured with an awareness of the Hereafter, even the most beautiful worldly environment cannot, by itself, help them grow into people of true character.",
+      "name": "Md. Masudur Rahman",
+      "role": "Chairman, Al Hytham International Academy",
+      "image": "/assets/images/common/Chairman.png",
+      "imageAlt": "Md. Masudur Rahman"
+    },
+    "branches": {
+      "kicker": "Our Campus",
+      "title": "Our Branches"
+    },
+    "cta": {
+      "kicker": "Get in Touch",
+      "title": "We’re here to support your child’s learning journey",
+      "description": "Contact us Sunday through Thursday, between 9:00 AM and 3:00 PM, for information about admissions, the curriculum, and other enquiries.",
+      "phoneLabel": "Call Us",
+      "contactLabel": "Contact Information"
+    }
+  },
+  "branches": [
+    {
+      "name": "Main Branch",
+      "tag": "Dhaka",
+      "address": "House 19, Road 06, DIT Project, Merul Badda, Dhaka 1212",
+      "email": "info@alhythamacademy.com",
+      "phone": "+88001829-711665, +88001577-720000",
+      "phoneNote": "Office",
+      "url": "/branch/dhaka"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "Admission Process",
+      "url": "/admission-procedure"
+    },
+    {
+      "label": "Curriculum Overview",
+      "url": "/syllabus"
+    },
+    {
+      "label": "Careers",
+      "url": "/career"
+    },
+    {
+      "label": "Notices",
+      "url": "/notice"
+    },
+    {
+      "label": "Gallery",
+      "url": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact"
+    },
+    {
+      "label": "FAQ",
+      "url": "/faq"
+    }
+  ],
+  "legalLinks": [
+    {
+      "label": "Terms of Service",
+      "url": "/terms"
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "/privacy"
+    }
+  ]
+}

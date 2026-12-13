@@ -27,84 +27,164 @@
   },
   "navigation": [
     {
+      "id": "home",
       "label": "হোম",
       "url": "/"
     },
     {
-      "label": "আমাদের সম্পর্কে",
+      "id": "about",
+      "label": "পরিচিতি",
       "url": "/about",
       "children": [
         {
+          "id": "alHaytham",
+          "label": "আল-হাইসাম",
+          "url": "/about-ibn-haytham"
+        },
+        {
+          "id": "chairman",
           "label": "চেয়ারম্যানের বার্তা",
           "url": "/chairman-message"
         },
         {
-          "label": "লক্ষ্য ও উদ্দেশ্য",
+          "id": "visionMission",
+          "label": "ভিশন ও মিশন",
           "url": "/goals"
-        }
-      ]
-    },    
-    {
-      "label": "একাডেমিক",
-      "url": "/syllabus",
-      "children": [
-        {
-          "label": "কারিকুলাম রূপরেখা",
-          "url": "/syllabus"
         },
         {
-          "label": "সম্মানিত শিক্ষকবৃন্দ",
-          "url": "/teachers"
+          "id": "values",
+          "label": "আখলাক ও মূল্যবোধ",
+          "url": "/view/morality-and-values"
         }
       ]
     },
     {
+      "id": "academics",
+      "label": "একাডেমিক",
+      "url": "/syllabus",
+      "children": [
+        {
+          "id": "curriculum",
+          "label": "কারিকুলাম",
+          "url": "/syllabus"
+        },
+        {
+          "id": "teachers",
+          "label": "শিক্ষকবৃন্দ",
+          "url": "/teachers"
+        },
+        {
+          "id": "quran",
+          "label": "হিফযুল কুরআন",
+          "url": "/view/hifzul-quran"
+        },
+        {
+          "id": "languages",
+          "label": "ভাষাগত দক্ষতা",
+          "url": "/view/language-skills"
+        },
+        {
+          "id": "technology",
+          "label": "আধুনিক প্রযুক্তি",
+          "url": "/view/modern-technology"
+        },
+        {
+          "id": "books",
+          "label": "নিজস্ব বই",
+          "url": "/view/own-books"
+        },
+        {
+          "id": "pathways",
+          "label": "শিক্ষাপথ",
+          "url": "/view/route-change"
+        },
+        {
+          "id": "halaqah",
+          "label": "হালাকা ও নাসীহা",
+          "url": "/view/halaka-and-nasihah"
+        }
+      ]
+    },
+    {
+      "id": "admissions",
       "label": "ভর্তি",
       "url": "/admission-procedure",
       "children": [
         {
-          "label": "ভর্তির প্রক্রিয়া",
+          "id": "process",
+          "label": "ভর্তি প্রক্রিয়া",
           "url": "/admission-procedure"
         },
         {
-          "label": "ভর্তির আউটলাইন",
+          "id": "outline",
+          "label": "ভর্তি আউটলাইন",
           "url": "/admission_outline"
         },
         {
+          "id": "prospectus",
           "label": "প্রসপেক্টাস",
           "url": "/prospectus"
         },
         {
-          "label": "ফি চার্ট",
+          "id": "fees",
+          "label": "ফি তালিকা",
           "url": "/fee-chart"
         }
       ]
     },
     {
-      "label": "গ্যালারী",
-      "url": "/gallery",
+      "id": "campus",
+      "label": "ক্যাম্পাস",
+      "url": "/campus",
       "children": [
         {
-          "label": "ছবি",
+          "id": "gallery",
+          "label": "ছবি গ্যালারি",
           "url": "/gallery"
         },
         {
+          "id": "video",
           "label": "ভিডিও",
           "url": "/video"
+        },
+        {
+          "id": "branches",
+          "label": "শাখাসমূহ",
+          "url": "/branch"
+        },
+        {
+          "id": "dhakaBranch",
+          "label": "ঢাকা শাখা",
+          "url": "/branch/dhaka"
         }
       ]
     },
     {
-      "label": "যোগাযোগ",
-      "url": "/contact"
-    },
-    {
-      "label": "FAQ",
-      "url": "/faq"
-    },
-    {
-      "label": "নোটিশ",
-      "url": "/notice"
+      "id": "resources",
+      "label": "রিসোর্স",
+      "url": "/notice",
+      "children": [
+        {
+          "id": "notices",
+          "label": "নোটিশ",
+          "url": "/notice"
+        },
+        {
+          "id": "contact",
+          "label": "যোগাযোগ",
+          "url": "/contact"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ",
+          "url": "/faq"
+        },
+        {
+          "id": "parentLearning",
+          "label": "অভিভাবকদের দীনি শিক্ষা",
+          "url": "/view/parents-diniyat"
+        }
+      ]
     }
   ],
   "announcementsTitle": "গুরুত্বপূর্ণ আপডেট",
@@ -158,11 +238,11 @@
     "about": {
       "kicker": "আমাদের পরিচয়",
       "title": "কেন আল-হাইসাম ইন্টারন্যাশনাল একাডেমি",
-      "description": "মাদরাসা শিক্ষার গভীর ইসলামী জীবনদর্শন ও সাধারণ শিক্ষার সময়োপযোগী জ্ঞানের সমন্বয়ে উন্নত চরিত্রসমৃদ্ধ, সৃজনশীল ও মানবকল্যাণে নিবেদিত প্রজন্ম গড়ে তোলাই আমাদের লক্ষ্য।",
+      "description": "কুরআন ও সুন্নাহভিত্তিক শিক্ষা, জাতীয় শিক্ষাক্রম, ভাষা, বিজ্ঞান ও প্রযুক্তির সমন্বয়ে শিক্ষার্থীদের জ্ঞান, ঈমান ও চরিত্র বিকাশে সহায়তা করাই আমাদের শিক্ষাদর্শন।",
       "linkLabel": "প্রতিষ্ঠান সম্পর্কে জানুন",
       "stats": [
         {
-          "value": "২০২৩",
+          "value": "২০২৭",
           "label": "প্রতিষ্ঠার বছর"
         },
         {
@@ -170,7 +250,7 @@
           "label": "শিক্ষার বিশেষ বৈশিষ্ট্য"
         },
         {
-          "value": "০২",
+          "value": "০১",
           "label": "শাখা"
         }
       ]
@@ -247,19 +327,19 @@
       "items": [
         {
           "title": "নিজস্ব পরিবহন ব্যবস্থা",
-          "description": "প্রকাশিত তথ্য অনুযায়ী, ৫টি নিজস্ব বাস তিনটি রুটে শিক্ষার্থীদের আনা-নেওয়া করে।"
+          "description": "রুট, পিক-আপ পয়েন্ট, আসন ও ফি শিক্ষাবর্ষ অনুযায়ী পরিবর্তিত হতে পারে। আপনার এলাকার সুবিধা ও সময়সূচি ভর্তি অফিসে নিশ্চিত করুন।"
         },
         {
           "title": "আবাসিক ছাত্রাবাস",
-          "description": "দ্বিতীয় বা তদূর্ধ্ব শ্রেণির ছেলে শিক্ষার্থীদের জন্য সীমিত আবাসিক ব্যবস্থা।"
+          "description": "আবাসিক সুবিধা প্রযোজ্য হলে ভর্তির যোগ্য শ্রেণি, আসন, তত্ত্বাবধান, খাবার ও খরচ ভর্তি অফিসে নিশ্চিত করুন।"
         },
         {
           "title": "স্কলারশিপের সুযোগ",
-          "description": "মেধাবী শিক্ষার্থীদের জন্য স্কলারশিপ এবং অসচ্ছল পরিবারের শিক্ষার্থীদের জন্য বিশেষ আর্থিক সুবিধা রয়েছে।"
+          "description": "মেধাবী, এতিম বা আর্থিকভাবে অসচ্ছল শিক্ষার্থীদের জন্য সহায়তা প্রযোজ্য কি না, যোগ্যতা, আবেদন পদ্ধতি ও পরিমাণ ভর্তি অফিসে নিশ্চিত করুন।"
         },
         {
           "title": "একাধিক সন্তানের জন্য ছাড়",
-          "description": "একই বাবা-মায়ের দুই সন্তান ভর্তি হলে দ্বিতীয়জনের ভর্তি ও টিউশন ফি অর্ধেক।"
+          "description": "ভাই-বোনের জন্য ফি-সুবিধা প্রযোজ্য কি না, কারা পাবেন এবং ছাড়ের পরিমাণ কত—ভর্তি অফিসে জেনে নিন।"
         }
       ]
     },

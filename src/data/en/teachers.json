@@ -1,0 +1,37 @@
+{
+  "sampleData": true,
+  "teachers": [
+    {
+      "id": "sample-01",
+      "name": "Ustadh Abdullah",
+      "role": "Qur’an and Tajwid",
+      "subject": "Qur’an Studies",
+      "education": "Hifz and Tajwid",
+      "initials": "A"
+    },
+    {
+      "id": "sample-02",
+      "name": "Ustadha Fariha",
+      "role": "Arabic Language",
+      "subject": "Arabic",
+      "education": "Arabic Language and Literature",
+      "initials": "F"
+    },
+    {
+      "id": "sample-03",
+      "name": "Ustadh Mahmud",
+      "role": "General Education",
+      "subject": "Bengali and English",
+      "education": "Language Education",
+      "initials": "M"
+    },
+    {
+      "id": "sample-04",
+      "name": "Ustadha Sumaiya",
+      "role": "General Education",
+      "subject": "Mathematics and Science",
+      "education": "Science Education",
+      "initials": "S"
+    }
+  ]
+}

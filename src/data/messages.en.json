@@ -1,0 +1,140 @@
+{
+  "header": {
+    "login": "Log in",
+    "preAdmission": "Apply",
+    "logoAlt": "Al Hytham International Academy logo",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "navigation": "Main navigation",
+    "submenu": "submenu",
+    "language": "Choose language"
+  },
+  "footer": {
+    "logoAlt": "Al Hytham International Academy logo",
+    "importantLinks": "Important Links",
+    "contact": "Contact",
+    "map": "View on Map",
+    "copyright": "All rights reserved."
+  },
+  "home": {
+    "sliderLabel": "Featured slides",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "slide": "Slide",
+    "scrollHint": "Scroll to explore",
+    "announcementsKicker": "Latest Updates",
+    "announcementsTitle": "Important Updates",
+    "allNotices": "View All Notices",
+    "announcementsLabel": "Important updates",
+    "ibnHaythamKicker": "A scholar of optics and scientific thought",
+    "pillarsKicker": "Our Foundations",
+    "pillarsTitle": "The Four Pillars of Al Hytham",
+    "pillarsDescription": "Faith, knowledge, character, and leadership are the foundations of our integrated educational approach.",
+    "more": "Learn More",
+    "facilitiesLink": "Explore Campus Facilities",
+    "contactKicker": "Get in Touch",
+    "contactTitle": "Contact Us",
+    "contactDescription": "Contact us with any questions, suggestions, or requests for assistance.",
+    "phone": "Call Us",
+    "email": "Email Us",
+    "address": "Our Location",
+    "feedback": "Send us your questions or feedback",
+    "branchesLink": "View All Branches",
+    "branchDetails": "Branch Details",
+    "map": "View on Map",
+    "allCampuses": "Our Branches",
+    "faqKicker": "Answers to Your Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqLink": "View All Questions"
+  },
+  "pages": {
+    "academyName": "Al Hytham International Academy",
+    "home": "Home",
+    "sidebarTitle": "Important Links",
+    "contactTitle": "Contact",
+    "goals": {
+      "vision": "Our Vision",
+      "visionText": "To build a world-class Islamic educational institution grounded in the light of the Qur’an, the pursuit of knowledge, and good character—where every student can grow into a thoughtful, capable, and responsible person devoted to the wellbeing of this life and the Hereafter.",
+      "admission": "Admission Information",
+      "about": "Explore Our Educational Approach"
+    },
+    "syllabus": {
+      "progress": "Progress at Every Stage",
+      "levels": "Learning Stages",
+      "knowledge": "Knowledge and Life Skills"
+    },
+    "teachers": {
+      "studentSupport": "Supporting Every Student",
+      "roles": "The Teacher’s Role",
+      "classroom": "Learning in the Classroom",
+      "methods": "How Learning Happens",
+      "methodsDescription": "Students have opportunities to discuss, investigate, practise, and reflect on their learning through a range of approaches."
+    },
+    "campus": {
+      "environment": "A Place to Learn",
+      "facilities": "Campus Facilities",
+      "outsideClassroom": "Learning Beyond the Classroom",
+      "activities": "Co-curricular and Student Development Activities",
+      "activitiesDescription": "Activities can enrich learning while supporting confidence, creativity, leadership, teamwork, and ethical development.",
+      "support": "Support for Families and Students",
+      "supportTitle": "Transport and Financial Assistance"
+    },
+    "admission": {
+      "start": "Start Your Application",
+      "formTitle": "Get the Application Form",
+      "formDescription": "Download and print the form, complete it by hand, and submit it to the admissions office with the required documents. Check the latest instructions before submitting.",
+      "download": "Download Form",
+      "questions": "Questions about age criteria, available seats, deadlines, or admission? Contact the admissions office.",
+      "call": "Call for Information",
+      "fees": "View Fee Information",
+      "contact": "View Contact Information",
+      "application": "From Application to Enrolment",
+      "steps": "Admission Steps",
+      "prepare": "Prepare in Advance",
+      "documents": "Required Documents",
+      "documentItems": [
+        "A copy of the student’s birth registration or birth certificate",
+        "Recent passport-size photographs of the student",
+        "Previous school transcript or testimonial, where applicable",
+        "A copy of the parent or guardian’s national ID",
+        "Any additional documents requested by the admissions office"
+      ],
+      "supportKicker": "Admission-Related Support",
+      "supportTitle": "Transport, Accommodation, and Financial Assistance"
+    },
+    "gallery": {
+      "fullImage": "View full-size image"
+    },
+    "fees": {
+      "call": "Call for Fee Information",
+      "caption": "Fees and Services",
+      "category": "Category",
+      "item": "Fee or Service",
+      "frequency": "Payment Schedule",
+      "amount": "Amount",
+      "details": "Details",
+      "confirm": "Confirm with the office",
+      "currency": "BDT",
+      "policies": "Important Information"
+    },
+    "generic": {
+      "readMore": "Read More",
+      "formHeading": "Send Us a Message",
+      "fullName": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "email": "Email Address (optional)",
+      "emailPlaceholder": "Enter your email",
+      "message": "Your Message",
+      "messagePlaceholder": "Write your question or message",
+      "submit": "Send Message",
+      "visionMission": "Our Vision and Mission",
+      "mainBranchDhaka": "Main Branch — Dhaka.",
+      "mainBranchLink": "Main Branch — Dhaka",
+      "allBranches": "View All Branches",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email"
+    }
+  }
+}

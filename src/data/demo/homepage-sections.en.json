@@ -1,0 +1,241 @@
+{
+  "academicPrograms": {
+    "kicker": "Academic Programs",
+    "title": "Areas of integrated learning",
+    "description": "These subject-area cards are presentation samples. Replace them with verified grade, subject, and programme information.",
+    "items": [
+      {
+        "id": "islamic-studies",
+        "icon": "۞",
+        "title": "Islamic Studies",
+        "description": "Learning about the Qur’an, Sunnah, character, and an Islamic way of life.",
+        "url": "/view/hifzul-quran",
+        "actionLabel": "Learn More"
+      },
+      {
+        "id": "national-curriculum",
+        "icon": "▤",
+        "title": "National Curriculum",
+        "description": "Learning general subjects based on the published curriculum.",
+        "url": "/syllabus",
+        "actionLabel": "View Curriculum"
+      },
+      {
+        "id": "languages",
+        "icon": "文",
+        "title": "Languages and Communication",
+        "description": "Learning and expressing ideas in Bengali, Arabic, and English.",
+        "url": "/view/language-skills",
+        "actionLabel": "Learn More"
+      },
+      {
+        "id": "science-technology",
+        "icon": "⌘",
+        "title": "Science and Technology",
+        "description": "An introduction to science, technology, and digital skills.",
+        "url": "/view/modern-technology",
+        "actionLabel": "Learn More"
+      }
+    ]
+  },
+  "academicAchievements": {
+    "kicker": "Academic Progress",
+    "title": "Achievements and Recognition",
+    "description": "Replace these demo cards with verified results and recognition when approved information is available.",
+    "items": [
+      {
+        "id": "examination-results",
+        "icon": "01",
+        "title": "Examination Results",
+        "description": "Add approved examination results and academic progress information here."
+      },
+      {
+        "id": "scholarships",
+        "icon": "02",
+        "title": "Scholarship Achievements",
+        "description": "Publish verified scholarships, recipients, and academic years."
+      },
+      {
+        "id": "awards",
+        "icon": "03",
+        "title": "Awards and Recognition",
+        "description": "Add details of confirmed awards or institutional recognition."
+      },
+      {
+        "id": "student-achievements",
+        "icon": "04",
+        "title": "Student Achievements",
+        "description": "With permission, highlight verified student achievements."
+      }
+    ]
+  },
+  "teachers": {
+    "kicker": "Teachers and Staff",
+    "title": "Teachers supporting every learner",
+    "description": "These profiles are samples from the teacher data file. Replace them with verified biographies and photographs.",
+    "viewAllLabel": "View All Teachers",
+    "viewAllUrl": "/teachers"
+  },
+  "gallery": {
+    "kicker": "A Glimpse of Campus",
+    "title": "Learning, places, and activities",
+    "description": "A look at our campus and learning spaces.",
+    "items": [],
+    "viewAllLabel": "View All Photos",
+    "viewAllUrl": "/gallery"
+  },
+  "events": {
+    "kicker": "Events and Activities",
+    "title": "Moments of learning",
+    "description": "Replace the demo entries with academy-approved details and confirmed dates before publication.",
+    "upcomingLabel": "Upcoming",
+    "recentLabel": "Activity",
+    "items": [
+      {
+        "id": "upcoming-demo",
+        "status": "upcoming",
+        "date": "Date to be confirmed",
+        "title": "Co-curricular Activity",
+        "description": "Add the approved activity name, details, and confirmed date here.",
+        "image": "/assets/images/slider/S-1.png",
+        "imageAlt": "Students gathered on campus"
+      },
+      {
+        "id": "learning-demo",
+        "status": "recent",
+        "date": "Demo entry — verify date",
+        "title": "Collaborative Learning",
+        "description": "Add verified details and photographs of completed activities here.",
+        "image": "/assets/images/slider/s-3.jpg",
+        "imageAlt": "Students studying the Qur’an"
+      }
+    ],
+    "allEventsLabel": "View All Notices and Updates",
+    "allEventsUrl": "/notice"
+  },
+  "studentLife": {
+    "kicker": "Student Life",
+    "title": "Growing beyond the classroom",
+    "description": "These activities are sample ideas. Edit them to reflect programmes actually offered by the academy.",
+    "items": [
+      {
+        "id": "sports",
+        "icon": "⚽",
+        "title": "Sports and Games",
+        "description": "Participation, wellbeing, and the practice of sportsmanship."
+      },
+      {
+        "id": "culture",
+        "icon": "✦",
+        "title": "Cultural Activities",
+        "description": "Opportunities for creativity and cultural expression."
+      },
+      {
+        "id": "debate",
+        "icon": "❝",
+        "title": "Debate and Competitions",
+        "description": "Practising reasoning, confidence, and respectful discussion."
+      },
+      {
+        "id": "clubs",
+        "icon": "◎",
+        "title": "Student Clubs",
+        "description": "A sample presentation of interest-based groups and initiatives."
+      },
+      {
+        "id": "co-curricular",
+        "icon": "↗",
+        "title": "Co-curricular Learning",
+        "description": "Complementary experiences in learning, responsibility, and teamwork."
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "Parent and Guardian Feedback",
+    "title": "Family Perspectives",
+    "description": "These are demo testimonials. Use verified comments and obtain guardian consent before publication.",
+    "items": [
+      {
+        "id": "guardian-demo-1",
+        "name": "Demo Guardian 1",
+        "relation": "Student’s guardian — sample",
+        "quote": "Regular communication with families is important for understanding a child’s learning and development.",
+        "image": "/assets/images/demo/profile-avatar.svg",
+        "imageAlt": "Demo guardian profile"
+      },
+      {
+        "id": "guardian-demo-2",
+        "name": "Demo Guardian 2",
+        "relation": "Student’s guardian — sample",
+        "quote": "The academy’s focus on learning and character development matters to our family.",
+        "image": "/assets/images/demo/profile-avatar.svg",
+        "imageAlt": "Demo guardian profile"
+      },
+      {
+        "id": "guardian-demo-3",
+        "name": "Demo Guardian 3",
+        "relation": "Student’s guardian — sample",
+        "quote": "Clear communication about student progress helps families stay involved.",
+        "image": "/assets/images/demo/profile-avatar.svg",
+        "imageAlt": "Demo guardian profile"
+      }
+    ]
+  },
+  "admissionInfo": {
+    "kicker": "Admission Information",
+    "title": "From application to enrolment",
+    "description": "Explore the admission steps, application form, and required documents.",
+    "requirementsTitle": "Required Documents",
+    "applyLabel": "Admission Steps and Form",
+    "applyUrl": "/admission-procedure",
+    "documentsLabel": "View All Documents",
+    "documentsUrl": "/admission-procedure"
+  },
+  "studentResources": {
+    "kicker": "Calendar and Resources",
+    "title": "Useful information for students and families",
+    "description": "Contact the academy for any schedule or calendar that has not been published.",
+    "items": [
+      {
+        "id": "calendar",
+        "icon": "▦",
+        "title": "Academic Calendar",
+        "description": "Contact the academy for the latest calendar.",
+        "url": "/contact",
+        "actionLabel": "Contact Us"
+      },
+      {
+        "id": "class-routine",
+        "icon": "◷",
+        "title": "Class Routine",
+        "description": "Confirm the current class routine with the office.",
+        "url": "/contact",
+        "actionLabel": "Ask for Details"
+      },
+      {
+        "id": "exam-routine",
+        "icon": "✓",
+        "title": "Examination Routine",
+        "description": "Examination dates and instructions are shared through notices.",
+        "url": "/notice",
+        "actionLabel": "View Notices"
+      },
+      {
+        "id": "syllabus",
+        "icon": "▤",
+        "title": "Curriculum and Syllabus",
+        "description": "Explore the published curriculum information.",
+        "url": "/syllabus",
+        "actionLabel": "View Curriculum"
+      },
+      {
+        "id": "application-form",
+        "icon": "↓",
+        "title": "Admission Application Form",
+        "description": "View the existing application form and submission instructions.",
+        "url": "/admission-procedure",
+        "actionLabel": "View Form"
+      }
+    ]
+  }
+}
