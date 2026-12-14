@@ -34,17 +34,17 @@
     "sourceLabel": "Source: Ibn Al-Haytham Academy",
     "sections": [
       {
-        "heading": "Life and times",
-        "body": "Ibn al-Haytham, also known as Alhazen, was born in Basra around 965 CE. His work spanned mathematics, physics, astronomy, and philosophy."
-      },
-      {
-        "heading": "Contributions to optics",
-        "body": "His notable work, Kitab al-Manazir (The Book of Optics), explored light and vision, including reflection, refraction, and lenses."
-      },
-      {
-        "heading": "Observation and legacy",
-        "body": "He emphasized observation, experiment, and reasoned inquiry in studying the natural world. His work influenced the later development of optics and scientific thought."
-      }
+    "heading": "Life and times",
+    "body": "Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham, known in the Western world as Alhazen, was born on July 1, 965 AD, in Basra, Iraq, and died on March 6, 1040 AD, in Cairo, Egypt. One of the greatest mathematicians, astronomers, and physicists of the Islamic Golden Age, he initially worked as a high-ranking government official in Basra before resigning to dedicate himself entirely to scientific research. He later traveled to Cairo at the invitation of the Fatimid Caliph Al-Hakim to build a dam to regulate the annual flooding of the Nile River. Upon realizing the project was impossible with the technology of that era, he feigned madness to escape the Caliph's wrath and potential execution. This resulted in nearly 10 years of house arrest (1011–1021 AD), a period of confinement during which he authored his magnum opus."
+  },
+  {
+    "heading": "Contributions to optics",
+    "body": "Ibn al-Haytham refuted the ancient Greek emission theory of Euclid and Ptolemy—which claimed light rays emitted from the eyes—and proved through mathematical and experimental logic that vision occurs when light reflects off objects and enters the eye. In his seminal 7-volume treatise, Kitab al-Manazir (The Book of Optics), he thoroughly explained reflection, refraction, color dispersion, lenses, mirrors, and ocular anatomy (including the cornea, lens, retina, and optic nerve). Furthermore, through his experiments with the Camera Obscura (Al-Bayt al-Muzlim), he projected inverted images onto the wall of a darkened room through a small pinhole, proving the rectilinear propagation of light and laying the foundation for modern cameras and photography."
+  },
+  {
+    "heading": "Observation and legacy",
+    "body": "Often regarded as the world's 'first true scientist,' Ibn al-Haytham pioneered the modern scientific method by insisting that hypotheses must be verified through repeated, controlled experiments and mathematical proof rather than philosophical speculation alone. Translated into Latin as De Aspectibus or Perspectiva during the 12th and 13th centuries, his work profoundly influenced European Renaissance figures such as Roger Bacon, Johannes Kepler, Galileo Galilei, René Descartes, and Sir Isaac Newton, directly shaping the development of telescopes, microscopes, and modern optical engineering. In recognition of his enduring legacy, a crater on the Moon is named 'Alhazen,' and UNESCO celebrated 2015 as the International Year of Light to mark the 1,000th anniversary of his Book of Optics."
+  }
     ]
   },
   {
