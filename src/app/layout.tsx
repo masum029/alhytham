@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri, Noto_Serif_Bengali } from "next/font/google";
 import "./globals.css";
+import "./homepage.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { LocaleProvider } from "@/components/LocaleProvider";
+import { getLocale } from "@/lib/locale";
+import { getHomepageData } from "@/lib/site-data";
 
 const hindSiliguri = Hind_Siliguri({
   subsets: ["bengali"],
@@ -18,18 +22,26 @@ const notoSerifBengali = Noto_Serif_Bengali({
   variable: "--font-noto-serif-bengali",
 });
 
-export const metadata: Metadata = {
-  title: "আল-হাইসাম ইন্টারন্যাশনাল একাডেমি",
-  description: "আদর্শ মানুষ গড়ার প্রত্যয়ে আমাদের পথচলা"
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const site = getHomepageData(locale).site;
+  return {
+    title: site.name,
+    description: site.topMessage,
+  };
+}
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const locale = await getLocale();
+
   return (
-    <html lang="bn">
+    <html lang={locale} dir="ltr">
       <body className={`${hindSiliguri.variable} ${notoSerifBengali.variable}`}>
-        <Header />
-        <main>{children}</main>
-        <Footer />
+        <LocaleProvider initialLocale={locale}>
+          <Header />
+          {children}
+          <Footer locale={locale} />
+        </LocaleProvider>
       </body>
     </html>
   );

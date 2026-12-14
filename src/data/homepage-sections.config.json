@@ -1,0 +1,23 @@
+[
+  { "id": "hero", "enabled": true, "order": 1 },
+  { "id": "announcements", "enabled": true, "order": 2 },
+  { "id": "aboutIbnHaytham", "enabled": true, "order": 3 },
+  { "id": "about", "enabled": true, "order": 4 },
+  { "id": "pillars", "enabled": true, "order": 5 },
+  { "id": "academicPrograms", "enabled": false, "order": 6 },
+  { "id": "features", "enabled": true, "order": 7 },
+  { "id": "academicAchievements", "enabled": false, "order": 8 },
+  { "id": "facilities", "enabled": true, "order": 9 },
+  { "id": "teachers", "enabled": true, "order": 10 },
+  { "id": "gallery", "enabled": true, "order": 11 },
+  { "id": "events", "enabled": false, "order": 12 },
+  { "id": "studentLife", "enabled": true, "order": 13 },
+  { "id": "testimonials", "enabled": true, "order": 14 },
+  { "id": "admissionInfo", "enabled": true, "order": 15 },
+  { "id": "studentResources", "enabled": false, "order": 16 },
+  { "id": "faq", "enabled": true, "order": 17 },
+  { "id": "contactInfo", "enabled": true, "order": 18 },
+  { "id": "branches", "enabled": true, "order": 19 },
+  { "id": "chairmanMessage", "enabled": true, "order": 20 },
+  { "id": "contactCta", "enabled": true, "order": 21 }
+]

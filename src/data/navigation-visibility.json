@@ -1,0 +1,78 @@
+{
+  "routes": {
+    "/": true,
+    "/about": true,
+    "/about-ibn-haytham": true,
+    "/chairman-message": true,
+    "/goals": true,
+    "/campus": true,
+    "/career": false,
+    "/syllabus": true,
+    "/teachers": true,
+    "/view/hifzul-quran": true,
+    "/view/language-skills": true,
+    "/view/modern-technology": true,
+    "/view/morality-and-values": false,
+    "/view/own-books": false,
+    "/view/route-change": false,
+    "/view/halaka-and-nasihah": false,
+    "/view/parents-diniyat": true,
+    "/admission-procedure": true,
+    "/admission_outline": true,
+    "/prospectus": false,
+    "/terms": false,
+    "/privacy": false,
+    "/fee-chart": true,
+    "/gallery": true,
+    "/video": false,
+    "/contact": true,
+    "/branch": true,
+    "/branch/dhaka": false,
+    "/faq": true,
+    "/notice": true
+  },
+  "mainMenu": {
+    "home": true,
+    "about": true,
+    "academics": true,
+    "admissions": true,
+    "campus": true,
+    "resources": true
+  },
+  "subMenus": {
+    "about": {
+      "alHaytham": true,
+      "chairman": true,
+      "visionMission": true,
+      "values": true
+    },
+    "academics": {
+      "curriculum": true,
+      "teachers": true,
+      "quran": true,
+      "languages": true,
+      "technology": true,
+      "books": true,
+      "pathways": true,
+      "halaqah": true
+    },
+    "admissions": {
+      "process": true,
+      "outline": true,
+      "prospectus": false,
+      "fees": true
+    },
+    "campus": {
+      "gallery": true,
+      "video": false,
+      "branches": true,
+      "dhakaBranch": true
+    },
+    "resources": {
+      "notices": true,
+      "contact": true,
+      "faq": true,
+      "parentLearning": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">Demo illustration of a school library</title>
+  <rect width="900" height="600" fill="#eef5ef"/>
+  <rect x="58" y="58" width="784" height="390" rx="18" fill="#fff" stroke="#dce8dd" stroke-width="8"/>
+  <path d="M92 112h716v286H92z" fill="#f3e8d2"/>
+  <path d="M92 250h716M92 350h716" stroke="#8c6137" stroke-width="18"/>
+  <g stroke="#0e5b43" stroke-width="8">
+    <path d="M137 132v98M178 125v105M221 143v87M272 123v107M320 135v95M371 118v112M430 136v94M482 123v107M541 138v92M598 118v112M656 132v98M715 122v108M768 140v90"/>
+  </g>
+  <g stroke="#c89b52" stroke-width="9">
+    <path d="M120 268v68M160 264v72M203 279v57M250 263v73M295 270v66M343 258v78M397 274v62M448 264v72M505 276v60M556 262v74M610 274v62M667 261v75M721 270v66M772 258v78"/>
+  </g>
+  <path d="M178 448h544l70 82H108z" fill="#0e5b43"/>
+  <path d="M300 446l-25 112M600 446l25 112" stroke="#18332b" stroke-width="18"/>
+  <path d="M357 395c12-48 53-73 93-73s81 25 93 73" fill="#d9e8dc"/>
+</svg>

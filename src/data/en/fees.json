@@ -1,0 +1,31 @@
+{
+  "notice": "Call the admissions office for current fees by grade and academic year.",
+  "items": [
+    {
+      "category": "Admission",
+      "name": "Admission Fee",
+      "frequency": "One-time",
+      "amount": null,
+      "note": "Contact the admissions office for applicable grade- and year-based fees"
+    },
+    {
+      "category": "Education",
+      "name": "Monthly Tuition Fee",
+      "frequency": "Monthly",
+      "amount": null,
+      "note": "Confirm the grade-specific fee with the office"
+    },
+    {
+      "category": "Services",
+      "name": "Transport Fee",
+      "frequency": "Route-based",
+      "amount": null,
+      "note": "Confirm transport availability and routes with the office"
+    }
+  ],
+  "policies": [
+    "Fees, applicable charges, and payment deadlines may change by academic year.",
+    "Before completing admission, confirm the latest fee schedule in writing with the academy office.",
+    "Ask separately about any additional charges for services such as transport, where applicable."
+  ]
+}

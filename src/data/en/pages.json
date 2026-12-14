@@ -1,0 +1,541 @@
+[
+  {
+    "path": "about",
+    "title": "About Us",
+    "subtitle": "An integrated educational approach rooted in faith and enriched by modern knowledge",
+    "intro": "Students today need an education that supports not only learning, but also faith, character, critical thinking, and a sense of responsibility. Al Hytham International Academy’s educational approach brings together Qur’an- and Sunnah-based learning, the national curriculum, Arabic and English, science, and technology. We aim to help students build knowledge and skills so they can contribute to the wellbeing of their families and communities with good character.",
+    "sections": [
+      {
+        "heading": "Faith",
+        "body": "A way of life rooted in the Qur’an and Sunnah, sound belief, and the practice of Islamic values."
+      },
+      {
+        "heading": "Knowledge",
+        "body": "Building foundations in religious learning, the national curriculum, languages, science, and technology."
+      },
+      {
+        "heading": "Character",
+        "body": "Nurturing honesty, discipline, responsibility, self-control, and human values."
+      },
+      {
+        "heading": "Leadership and Competence",
+        "body": "Encouraging communication, problem-solving, creativity, and technology awareness."
+      }
+    ]
+  },
+  {
+    "path": "about-ibn-haytham",
+    "title": "About Al-Haytham",
+    "subtitle": "Abu Ali al-Hasan ibn al-Haytham",
+    "intro": "Abu Ali al-Hasan ibn al-Haytham was a tenth-century Muslim scholar who made significant contributions to optics, mathematics, and astronomy. His observational approach and writings influenced later scientific study.",
+    "image": "/assets/images/ibn-al-haytham.png",
+    "imageAlt": "Portrait of Ibn al-Haytham",
+    "sourceUrl": "https://ibnalhaythamacademy.com/about-ibn-haytham/",
+    "sourceLabel": "Source: Ibn Al-Haytham Academy",
+    "sections": [
+      {
+    "heading": "Life and times",
+    "body": "Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham, known in the Western world as Alhazen, was born on July 1, 965 AD, in Basra, Iraq, and died on March 6, 1040 AD, in Cairo, Egypt. One of the greatest mathematicians, astronomers, and physicists of the Islamic Golden Age, he initially worked as a high-ranking government official in Basra before resigning to dedicate himself entirely to scientific research. He later traveled to Cairo at the invitation of the Fatimid Caliph Al-Hakim to build a dam to regulate the annual flooding of the Nile River. Upon realizing the project was impossible with the technology of that era, he feigned madness to escape the Caliph's wrath and potential execution. This resulted in nearly 10 years of house arrest (1011–1021 AD), a period of confinement during which he authored his magnum opus."
+  },
+  {
+    "heading": "Contributions to optics",
+    "body": "Ibn al-Haytham refuted the ancient Greek emission theory of Euclid and Ptolemy—which claimed light rays emitted from the eyes—and proved through mathematical and experimental logic that vision occurs when light reflects off objects and enters the eye. In his seminal 7-volume treatise, Kitab al-Manazir (The Book of Optics), he thoroughly explained reflection, refraction, color dispersion, lenses, mirrors, and ocular anatomy (including the cornea, lens, retina, and optic nerve). Furthermore, through his experiments with the Camera Obscura (Al-Bayt al-Muzlim), he projected inverted images onto the wall of a darkened room through a small pinhole, proving the rectilinear propagation of light and laying the foundation for modern cameras and photography."
+  },
+  {
+    "heading": "Observation and legacy",
+    "body": "Often regarded as the world's 'first true scientist,' Ibn al-Haytham pioneered the modern scientific method by insisting that hypotheses must be verified through repeated, controlled experiments and mathematical proof rather than philosophical speculation alone. Translated into Latin as De Aspectibus or Perspectiva during the 12th and 13th centuries, his work profoundly influenced European Renaissance figures such as Roger Bacon, Johannes Kepler, Galileo Galilei, René Descartes, and Sir Isaac Newton, directly shaping the development of telescopes, microscopes, and modern optical engineering. In recognition of his enduring legacy, a crater on the Moon is named 'Alhazen,' and UNESCO celebrated 2015 as the International Year of Light to mark the 1,000th anniversary of his Book of Optics."
+  }
+    ]
+  },
+  {
+    "path": "chairman-message",
+    "title": "Chairman’s Message",
+    "subtitle": "Md. Masudur Rahman",
+    "intro": "If children are not nurtured with an awareness of the Hereafter in their tender hearts, no matter how beautiful the worldly environment in which they grow up, they will not develop into people of true character.",
+    "sections": [
+      {
+        "heading": "Md. Masudur Rahman",
+        "body": "Chairman, Al Hytham International Academy"
+      }
+    ],
+    "image": "/assets/images/common/Chairman.png",
+    "imageAlt": "Md. Masudur Rahman"
+  },
+  {
+    "path": "goals",
+    "title": "Our Vision and Mission",
+    "subtitle": "Faith • Knowledge • Character • Leadership",
+    "intro": "Our mission is to support students in building a strong religious foundation, academic knowledge, language skills, future-ready learning, and good character.",
+    "sections": [
+      {
+        "heading": "Islamic Foundation",
+        "body": "Supporting students in strengthening their faith, worship, and Islamic way of life through the teachings of the Qur’an and Sunnah."
+      },
+      {
+        "heading": "Academic Learning",
+        "body": "Emphasising learning, curiosity, and the development of relevant skills through the national curriculum."
+      },
+      {
+        "heading": "Language Proficiency",
+        "body": "Helping students learn, express ideas, and communicate in Arabic, Bengali, and English."
+      },
+      {
+        "heading": "Future-Ready Learning",
+        "body": "Introducing students to science, technology, and relevant skills for the future."
+      },
+      {
+        "heading": "Character and Leadership",
+        "body": "Encouraging good character, responsibility, creativity, critical thinking, and a spirit of service."
+      }
+    ]
+  },
+  {
+    "path": "campus",
+    "title": "Campus Facilities and Co-curricular Activities",
+    "subtitle": "A learning environment that supports student care and development",
+    "intro": "Al Hytham International Academy aims to foster a safe, clean, and inspiring learning environment. Classrooms are intended to be respectful, participatory, student-centred, and aligned with Islamic values; technology is used to support learning.",
+    "sections": [
+      {
+        "heading": "Smart Classrooms",
+        "body": "A participatory learning environment supported by digital technology and interactive resources."
+      },
+      {
+        "heading": "Qur’an and Hifz Centre",
+        "body": "A dedicated learning environment for tajwid, memorisation, and the study of the Qur’an."
+      },
+      {
+        "heading": "Science, STEM, and Technology Lab",
+        "body": "Opportunities to learn and practise science and STEM, including robotics, AI, and coding."
+      },
+      {
+        "heading": "Library and Learning Resources",
+        "body": "Access to Islamic and academic books and other learning resources."
+      },
+      {
+        "heading": "Language Learning Centre",
+        "body": "An environment to practise listening, speaking, reading, and writing in Arabic, Bengali, and English."
+      },
+      {
+        "heading": "Prayer Space and Spiritual Environment",
+        "body": "An environment that supports regular prayer, Islamic activities, and spiritual development."
+      },
+      {
+        "heading": "Multipurpose Hall",
+        "body": "A space intended for seminars, presentations, cultural activities, and special events."
+      },
+      {
+        "heading": "Indoor and Outdoor Sports",
+        "body": "Opportunities to support physical wellbeing, teamwork, and leadership through sports."
+      },
+      {
+        "heading": "Safe Campus",
+        "body": "An emphasis on safety, controlled access, and a supportive environment for students."
+      },
+      {
+        "heading": "Health and Wellness",
+        "body": "First aid and arrangements to support students’ overall wellbeing."
+      },
+      {
+        "heading": "Parent Communication",
+        "body": "Regular communication, updates on student progress, and digital updates."
+      },
+      {
+        "heading": "Islamic Activities",
+        "body": "Qur’an recitation, hamd and naat, Islamic talks and quizzes, and events rooted in Islamic culture and values."
+      },
+      {
+        "heading": "Academic and Creative Activities",
+        "body": "Handwriting and calligraphy, drawing and creative writing, language presentations and debate, and mathematics and STEM challenges."
+      },
+      {
+        "heading": "Leadership and Personal Development",
+        "body": "Public speaking, leadership and teamwork, problem-solving, collaborative projects, and innovation challenges."
+      },
+      {
+        "heading": "Educational Visits and Experiential Learning",
+        "body": "Educational activities based on real-world experiences, including visits to museums, science centres, and historic sites."
+      },
+      {
+        "heading": "Sports and Physical Development",
+        "body": "Indoor and outdoor sports, exercise, fitness activities, and an annual sports competition."
+      },
+      {
+        "heading": "Academy Transport",
+        "body": "Routes, pick-up points, seats, and fees may change by academic year. Confirm availability in your area and the current schedule with the admissions office."
+      },
+      {
+        "heading": "Residential Accommodation",
+        "body": "If residential facilities are available, confirm eligible grades, availability, supervision, meals, and costs with the admissions office."
+      },
+      {
+        "heading": "Scholarships",
+        "body": "Ask the admissions office whether support is available for eligible students, and confirm the criteria, application process, deadline, and amount."
+      },
+      {
+        "heading": "Sibling Fee Concession",
+        "body": "Ask the admissions office whether a sibling fee concession applies, who is eligible, and what the concession covers."
+      }
+    ]
+  },
+  {
+    "path": "syllabus",
+    "title": "Curriculum Overview",
+    "subtitle": "Learning stages and syllabus",
+    "intro": "At each stage, the focus is on building age-appropriate foundations, steady progress, and a balanced combination of religious and general education.",
+    "sections": [
+      {
+        "heading": "Pre-primary",
+        "body": "Playgroup (ages 3–4), Nursery (ages 4–5), Kindergarten (ages 5–6)"
+      },
+      {
+        "heading": "Primary",
+        "body": "Grades 1–5 (ages 6–11)"
+      },
+      {
+        "heading": "Secondary",
+        "body": "Grade 6 (ages 11–12)"
+      },
+      {
+        "heading": "Syllabus",
+        "body": "Qur’an memorisation; Arabic and English; Islamic Studies; Bengali, mathematics, science, general knowledge, drawing, and handwriting."
+      },
+      {
+        "heading": "Pathway Options",
+        "body": "Published information describes the possibility of progressing to Alia, Qawmi, or general education after the secondary stage."
+      }
+    ]
+  },
+  {
+    "path": "teachers",
+    "title": "Our Teachers",
+    "subtitle": "The teacher’s role and teaching approach",
+    "intro": "At Al Hytham, a teacher is more than an instructor; teachers support students’ learning, character, and skills development. Alongside Islamic tarbiyah, teaching is intended to encourage discussion, enquiry, practice, and collaborative learning.",
+    "sections": [
+      {
+        "heading": "Mentor",
+        "body": "Listens carefully to students and offers guidance to support learning progress, personal development, and religious practice."
+      },
+      {
+        "heading": "Muallim and Murabbi",
+        "body": "Supports students in learning subject knowledge while nurturing Islamic values, manners, and good character."
+      },
+      {
+        "heading": "Coach",
+        "body": "Encourages and supports students as they practise critical thinking, problem-solving, confidence, and leadership."
+      },
+      {
+        "heading": "Lifelong Learner",
+        "body": "Continues to enrich the learning experience through regular study, reflection on teaching, and professional development."
+      },
+      {
+        "heading": "Role Model",
+        "body": "Sets a positive example for students through conduct, ethics, and responsibility."
+      },
+      {
+        "heading": "Halaqah Learning",
+        "body": "Small learning groups offer opportunities to discuss, reflect on, and learn about the Qur’an, Hadith, tarbiyah, and values."
+      },
+      {
+        "heading": "Project-Based Learning",
+        "body": "Students plan, investigate, and work on a real-life topic or problem, then present what they have learned."
+      },
+      {
+        "heading": "Inquiry-Based Learning",
+        "body": "Students practise asking questions, finding information and evidence, evaluating it, and building their understanding."
+      },
+      {
+        "heading": "Experiential Learning",
+        "body": "Observation, hands-on practice, and discussion of experience help make learning meaningful."
+      },
+      {
+        "heading": "Collaborative Learning",
+        "body": "Students learn from one another through teamwork, discussion, and sharing responsibilities."
+      },
+      {
+        "heading": "Reflective Learning",
+        "body": "Students reflect on what they have learned, how they can apply it, and what they may need to practise further."
+      }
+    ]
+  },
+  {
+    "path": "admission-procedure",
+    "title": "Admission Process",
+    "subtitle": "Application, required documents, and admission information",
+    "intro": "Explore the admission process, application form, and required documents. Contact the admissions office for application assistance.",
+    "sections": [
+      {
+        "heading": "Check Grade, Age, and Availability",
+        "body": "Contact the admissions office for guidance on grade placement, eligibility, and application timelines."
+      },
+      {
+        "heading": "Complete the Application Form",
+        "body": "Download the application form from the website or collect one from the admissions office. Complete the student and parent or guardian details accurately."
+      },
+      {
+        "heading": "Submit the Application and Documents",
+        "body": "Submit the completed form to the admissions office with copies of the required documents. Check in advance whether original documents or any additional papers are needed."
+      },
+      {
+        "heading": "Assessment or Interview",
+        "body": "If applicable, ask the admissions office about the format, date, and preparation for a student assessment or parent interview."
+      },
+      {
+        "heading": "Confirm Fees and Enrolment",
+        "body": "Confirm the admission decision, grade-specific fees, any applicable transport or residential costs, and next steps to complete enrolment."
+      }
+    ]
+  },
+  {
+    "path": "admission_outline",
+    "title": "Admission Outline",
+    "subtitle": "Grade-based assessment",
+    "intro": "Grades included in the published admission assessment outline.",
+    "sections": [
+      {
+        "heading": "Grades Included in the Assessment",
+        "body": "Playgroup, Nursery, Kindergarten, and Grades 1, 2, 3, 4, and 5."
+      }
+    ]
+  },
+  {
+    "path": "prospectus",
+    "title": "Prospectus",
+    "subtitle": "Academy profile and admission guide",
+    "intro": "A download link will be added when an approved copy of the original prospectus is available.",
+    "sections": [
+      {
+        "heading": "Prospectus",
+        "body": "A downloadable copy of the original document could not be verified at this time."
+      }
+    ]
+  },
+  {
+    "path": "fee-chart",
+    "title": "Fee Chart",
+    "subtitle": "Admission and tuition fees",
+    "intro": "Contact the admissions office for current fee information by grade and academic year.",
+    "sections": []
+  },
+  {
+    "path": "gallery",
+    "title": "Photo Gallery",
+    "subtitle": "Moments from campus and student life",
+    "intro": "A few moments of learning and growth, from the classroom to campus.",
+    "sections": []
+  },
+  {
+    "path": "video",
+    "title": "Video Gallery",
+    "subtitle": "Videos and activities",
+    "intro": "Videos and activities",
+    "sections": [
+      {
+        "heading": "Videos",
+        "body": "Videos can be displayed on this page when links are provided."
+      }
+    ]
+  },
+  {
+    "path": "career",
+    "title": "Careers",
+    "subtitle": "Employment opportunities",
+    "intro": "Confirm current recruitment notices and application guidance through the academy.",
+    "sections": [
+      {
+        "heading": "Job Notices",
+        "body": "Current vacancies could not be verified at this time."
+      }
+    ]
+  },
+  {
+    "path": "faq",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to common questions",
+    "intro": "Initial information about admissions, the curriculum, and contacting the academy.",
+    "sections": [
+      {
+        "heading": "Where can I find admission information?",
+        "body": "See the admission process and the latest notices."
+      },
+      {
+        "heading": "Up to which grade is education offered?",
+        "body": "Published curriculum information covers pre-primary, primary, and up to Grade 6."
+      },
+      {
+        "heading": "How can I contact the academy?",
+        "body": "Phone: +880 01829-711665, +880 01577-720000; email: info@alhythamacademy.com."
+      },
+      {
+        "heading": "Where is the campus?",
+        "body": "House 19, Road 06, DIT Project, Merul Badda, Dhaka 1212, Bangladesh."
+      }
+    ]
+  },
+  {
+    "path": "contact",
+    "title": "Contact",
+    "subtitle": "Contact us with your questions, suggestions, or requests for assistance",
+    "intro": "Al Hytham International Academy, DIT Project, Merul Badda, Dhaka 1212, Bangladesh.",
+    "sections": [
+      {
+        "heading": "Call Us",
+        "body": "+880 1829-711665, +880 1577-720000 · Sunday–Thursday, 9:00 AM–3:00 PM."
+      },
+      {
+        "heading": "Email Us",
+        "body": "info@alhythamacademy.com"
+      },
+      {
+        "heading": "Address",
+        "body": "Al Hytham International Academy, House 19, Road 06, DIT Project, Merul Badda, Dhaka 1212, Bangladesh."
+      }
+    ]
+  },
+  {
+    "path": "branch",
+    "title": "Our Branches",
+    "subtitle": "Al Hytham International Academy campus",
+    "intro": "The published website lists the main branch.",
+    "sections": [
+      {
+        "heading": "Branches",
+        "body": "Main Branch — Dhaka."
+      }
+    ]
+  },
+  {
+    "path": "branch/dhaka",
+    "title": "Main Branch",
+    "subtitle": "Badda, Dhaka",
+    "intro": "House 19, Road 06, DIT Project, Merul Badda, Dhaka 1212.",
+    "sections": [
+      {
+        "heading": "Contact",
+        "body": "Email: info@alhythamacademy.com · Office: +880 1829-711665, +880 1577-720000"
+      }
+    ]
+  },
+  {
+    "path": "notice",
+    "title": "Notices",
+    "subtitle": "Important announcements and updates",
+    "intro": "Important notices published by the academy.",
+    "sections": [],
+    "noticeList": true
+  },
+  {
+    "path": "notice_details/1",
+    "title": "Notice Regarding CCTV Installation on Student Transport",
+    "subtitle": "Published: June 10, 2026",
+    "intro": "A notice has been issued regarding the installation of CCTV cameras on student transport to further strengthen travel safety. Please check the original notice for full instructions.",
+    "sections": []
+  },
+  {
+    "path": "notice_details/2",
+    "title": "Eid al-Adha Holiday and Important Instructions",
+    "subtitle": "Published: May 20, 2026",
+    "intro": "Notice regarding the Eid al-Adha holiday and related instructions. Please check the original notice for full details.",
+    "sections": []
+  },
+  {
+    "path": "notice_details/3",
+    "title": "Urgent Notice on Student Health and Prevention of Infectious Diseases",
+    "subtitle": "Published: April 8, 2026",
+    "intro": "Urgent notice regarding student health and the prevention of infectious diseases.",
+    "sections": []
+  },
+  {
+    "path": "notice_details/4",
+    "title": "Ramadan and Eid al-Fitr Holiday Notice 2026",
+    "subtitle": "Published: March 5, 2026",
+    "intro": "Holiday notice for Ramadan and Eid al-Fitr.",
+    "sections": []
+  },
+  {
+    "path": "view/morality-and-values",
+    "title": "Character and Values",
+    "subtitle": "Practice, manners, and values",
+    "intro": "Among the foundational teachings of Islam is the practice of living by the knowledge one has gained, while nurturing good manners and values.",
+    "sections": []
+  },
+  {
+    "path": "view/hifzul-quran",
+    "title": "Qur’an Memorisation",
+    "subtitle": "Memorisation and recitation of the Qur’an",
+    "intro": "With the importance of learning the foundational texts of the Qur’an and Sunnah in mind, Qur’an memorisation is given special emphasis in the educational approach.",
+    "sections": []
+  },
+  {
+    "path": "view/language-skills",
+    "title": "Language Skills",
+    "subtitle": "Arabic, Bengali, and English",
+    "intro": "Language skills are important for engaging with today’s challenges and communicating da‘wah effectively.",
+    "sections": []
+  },
+  {
+    "path": "view/own-books",
+    "title": "Academy-Developed Learning Materials",
+    "subtitle": "Learning resources developed by the academy",
+    "intro": "Published information refers to the use of learning resources developed by the academy for Islamic Studies.",
+    "sections": []
+  },
+  {
+    "path": "view/modern-technology",
+    "title": "Thoughtful Use of Modern Technology in Education",
+    "subtitle": "Purposeful use of technology",
+    "intro": "The educational approach emphasises the thoughtful and effective use of modern technology in learning.",
+    "sections": []
+  },
+  {
+    "path": "view/route-change",
+    "title": "Options for Changing Learning Pathways",
+    "subtitle": "Future education pathways",
+    "intro": "Published information describes planning the syllabus with students’ future education pathways in mind.",
+    "sections": []
+  },
+  {
+    "path": "view/halaka-and-nasihah",
+    "title": "Halaqah and Nasihah Programme",
+    "subtitle": "A collaborative effort by teachers and parents",
+    "intro": "The approach emphasises collaboration between teachers and parents to support students’ academic progress and character development.",
+    "sections": []
+  },
+  {
+    "path": "view/parents-diniyat",
+    "title": "Islamic Learning for Parents",
+    "subtitle": "Learning about Islam as a family",
+    "intro": "Published information describes an initiative to encourage parents and families to learn about Islam.",
+    "sections": []
+  },
+  {
+    "path": "notice_details/5",
+    "title": "Annual Sports Competition and Awards Ceremony 2026",
+    "subtitle": "Published: January 21, 2026",
+    "intro": "Notice regarding the 2026 annual sports competition and awards ceremony. Please check the original notice for details.",
+    "sections": []
+  },
+  {
+    "path": "terms",
+    "title": "Terms of Service",
+    "subtitle": "Terms for using this website",
+    "intro": "The approved text of the website’s terms of service will be added to this page.",
+    "sections": [
+      {
+        "heading": "Terms",
+        "body": "The full text of the original terms could not be verified for this preliminary version."
+      }
+    ]
+  },
+  {
+    "path": "privacy",
+    "title": "Privacy Policy",
+    "subtitle": "Privacy of personal information",
+    "intro": "The approved privacy policy will be added to this page.",
+    "sections": [
+      {
+        "heading": "Privacy",
+        "body": "The full text of the original privacy policy could not be verified for this preliminary version."
+      }
+    ]
+  }
+]
